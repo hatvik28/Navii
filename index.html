@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navii - Your Travel Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Decorative Background Elements -->
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
+        
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">Navii</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link active">Explore</a>
+                <a href="#" class="nav-link">My Journeys</a>
+                <a href="#" class="nav-link">Community</a>
+            </div>
+            <div class="nav-profile">
+                <div class="profile-avatar">JD</div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Panel - Destination & Experiences -->
+            <section class="experiences-panel">
+                <!-- Destination Header -->
+                <div class="destination-header">
+                    <div class="destination-badge">Currently Planning</div>
+                    <h1 class="destination-title">USA</h1>
+                    <p class="destination-subtitle">21 days · Summer 2025</p>
+                    
+                    <div class="destination-search">
+                        <input type="text" placeholder="Search places, activities, restaurants..." class="search-input">
+                        <button class="search-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="category-filters">
+                    <button class="category-btn active">
+                        <span class="category-icon">🏛️</span>
+                        All
+                    </button>
+                    <button class="category-btn">
+                        <span class="category-icon">🏯</span>
+                        Landmarks
+                    </button>
+                    <button class="category-btn">
+                        <span class="category-icon">🍜</span>
+                        Food
+                    </button>
+                    <button class="category-btn">
+                        <span class="category-icon">🎭</span>
+                        Culture
+                    </button>
+                    <button class="category-btn">
+                        <span class="category-icon">🌿</span>
+                        Nature
+                    </button>
+                </div>
+
+                <!-- Experiences Feed -->
+                <div class="experiences-feed">
+                    <h2 class="section-title">
+                        <span>Traveler Experiences</span>
+                        <span class="experience-count">1,284 stories</span>
+                    </h2>
+
+                    <!-- Experience Card 1 -->
+                    <article class="experience-card" data-place="Grand Canyon, Arizona">
+                        <div class="experience-image">
+                            <img src="https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?w=400&h=300&fit=crop" alt="Grand Canyon">
+                            <div class="experience-overlay">
+                                <button class="add-to-plan-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 5v14M5 12h14"></path>
+                                    </svg>
+                                    Add to Plan
+                                </button>
+                            </div>
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-location">
+                                <span class="location-pin">📍</span>
+                                Grand Canyon, Arizona
+                            </div>
+                            <div class="experience-author">
+                                <div class="author-avatar" style="background: linear-gradient(135deg, #FF6B6B, #FF8E53);">MK</div>
+                                <div class="author-info">
+                                    <span class="author-name">Mike Reynolds</span>
+                                    <span class="author-date">2 weeks ago</span>
+                                </div>
+                                <div class="experience-rating">
+                                    <span class="rating-stars">★★★★★</span>
+                                </div>
+                            </div>
+                            <p class="experience-text">
+                                "No photo does this place justice! We hiked the South Rim trail at sunrise and the colors were unreal - oranges, reds, and purples everywhere. Pro tip: Book the Bright Angel Lodge months in advance. Also, bring way more water than you think you'll need!"
+                            </p>
+                            <div class="experience-tags">
+                                <span class="tag">Must Visit</span>
+                                <span class="tag">Sunrise</span>
+                                <span class="tag">Hiking</span>
+                            </div>
+                            <div class="experience-actions">
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                    </svg>
+                                    287
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                    </svg>
+                                    42
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="18" cy="5" r="3"></circle>
+                                        <circle cx="6" cy="12" r="3"></circle>
+                                        <circle cx="18" cy="19" r="3"></circle>
+                                        <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+                                    </svg>
+                                    Share
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Experience Card 2 -->
+                    <article class="experience-card" data-place="Times Square, New York City">
+                        <div class="experience-image">
+                            <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=400&h=300&fit=crop" alt="Times Square">
+                            <div class="experience-overlay">
+                                <button class="add-to-plan-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 5v14M5 12h14"></path>
+                                    </svg>
+                                    Add to Plan
+                                </button>
+                            </div>
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-location">
+                                <span class="location-pin">📍</span>
+                                Times Square, New York City
+                            </div>
+                            <div class="experience-author">
+                                <div class="author-avatar" style="background: linear-gradient(135deg, #4ECDC4, #556270);">JM</div>
+                                <div class="author-info">
+                                    <span class="author-name">Jessica Martinez</span>
+                                    <span class="author-date">1 month ago</span>
+                                </div>
+                                <div class="experience-rating">
+                                    <span class="rating-stars">★★★★☆</span>
+                                </div>
+                            </div>
+                            <p class="experience-text">
+                                "The energy here is absolutely electric! 🗽 Visit at night when all the billboards light up - it's like being inside a movie. Super touristy but still a must-see. Skip the chain restaurants and walk a few blocks for authentic NYC pizza instead."
+                            </p>
+                            <div class="experience-tags">
+                                <span class="tag">Iconic</span>
+                                <span class="tag">Nightlife</span>
+                                <span class="tag">Photography</span>
+                            </div>
+                            <div class="experience-actions">
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                    </svg>
+                                    156
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                    </svg>
+                                    28
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="18" cy="5" r="3"></circle>
+                                        <circle cx="6" cy="12" r="3"></circle>
+                                        <circle cx="18" cy="19" r="3"></circle>
+                                        <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+                                    </svg>
+                                    Share
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Experience Card 3 -->
+                    <article class="experience-card" data-place="In-N-Out Burger, Los Angeles">
+                        <div class="experience-image">
+                            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop" alt="Burger">
+                            <div class="experience-overlay">
+                                <button class="add-to-plan-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 5v14M5 12h14"></path>
+                                    </svg>
+                                    Add to Plan
+                                </button>
+                            </div>
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-location">
+                                <span class="location-pin">📍</span>
+                                In-N-Out Burger, Los Angeles
+                            </div>
+                            <div class="experience-author">
+                                <div class="author-avatar" style="background: linear-gradient(135deg, #A8E6CF, #88D8B0);">CW</div>
+                                <div class="author-info">
+                                    <span class="author-name">Chris Wilson</span>
+                                    <span class="author-date">3 weeks ago</span>
+                                </div>
+                                <div class="experience-rating">
+                                    <span class="rating-stars">★★★★★</span>
+                                </div>
+                            </div>
+                            <p class="experience-text">
+                                "You haven't lived until you've tried the secret menu! 🍔 Order 'Animal Style' fries and a Double-Double. It's a California institution and worth the hype. The one near LAX is perfect for a last meal before flying out!"
+                            </p>
+                            <div class="experience-tags">
+                                <span class="tag">Food Heaven</span>
+                                <span class="tag">Secret Menu</span>
+                                <span class="tag">California Classic</span>
+                            </div>
+                            <div class="experience-actions">
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                    </svg>
+                                    312
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                    </svg>
+                                    56
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="18" cy="5" r="3"></circle>
+                                        <circle cx="6" cy="12" r="3"></circle>
+                                        <circle cx="18" cy="19" r="3"></circle>
+                                        <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+                                    </svg>
+                                    Share
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Experience Card 4 -->
+                    <article class="experience-card" data-place="Golden Gate Bridge, San Francisco">
+                        <div class="experience-image">
+                            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=400&h=300&fit=crop" alt="Golden Gate Bridge">
+                            <div class="experience-overlay">
+                                <button class="add-to-plan-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 5v14M5 12h14"></path>
+                                    </svg>
+                                    Add to Plan
+                                </button>
+                            </div>
+                        </div>
+                        <div class="experience-content">
+                            <div class="experience-location">
+                                <span class="location-pin">📍</span>
+                                Golden Gate Bridge, San Francisco
+                            </div>
+                            <div class="experience-author">
+                                <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">SB</div>
+                                <div class="author-info">
+                                    <span class="author-name">Sarah Bennett</span>
+                                    <span class="author-date">1 week ago</span>
+                                </div>
+                                <div class="experience-rating">
+                                    <span class="rating-stars">★★★★★</span>
+                                </div>
+                            </div>
+                            <p class="experience-text">
+                                "Walking across the bridge is a bucket-list moment! 🌉 Start from the welcome center on the south side. It's about 1.7 miles across. Pro tip: Dress in layers - the fog rolls in fast and it gets COLD. Best photos from Battery Spencer viewpoint!"
+                            </p>
+                            <div class="experience-tags">
+                                <span class="tag">Iconic Landmark</span>
+                                <span class="tag">Walking</span>
+                                <span class="tag">Photography</span>
+                            </div>
+                            <div class="experience-actions">
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                    </svg>
+                                    428
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                    </svg>
+                                    63
+                                </button>
+                                <button class="action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="18" cy="5" r="3"></circle>
+                                        <circle cx="6" cy="12" r="3"></circle>
+                                        <circle cx="18" cy="19" r="3"></circle>
+                                        <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+                                    </svg>
+                                    Share
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Right Panel - Itinerary -->
+            <aside class="itinerary-panel">
+                <div class="itinerary-header">
+                    <h2 class="itinerary-title">Your Itinerary</h2>
+                    <button class="itinerary-action-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"></path>
+                        </svg>
+                        Add Custom
+                    </button>
+                </div>
+
+                <!-- Day Tabs -->
+                <div class="day-tabs">
+                    <button class="day-tab active">Day 1</button>
+                    <button class="day-tab">Day 2</button>
+                    <button class="day-tab">Day 3</button>
+                    <button class="day-tab">Day 4</button>
+                    <button class="day-tab add-day">+</button>
+                </div>
+
+                <!-- Itinerary Items -->
+                <div class="itinerary-items" id="itinerary-list">
+                    <div class="itinerary-item">
+                        <div class="item-time">9:00 AM</div>
+                        <div class="item-content">
+                            <div class="item-icon">🛬</div>
+                            <div class="item-details">
+                                <h4 class="item-title">Arrive at LAX Airport</h4>
+                                <p class="item-subtitle">Terminal 5 · Flight AA456</p>
+                            </div>
+                            <button class="item-remove" title="Remove">×</button>
+                        </div>
+                    </div>
+
+                    <div class="itinerary-item">
+                        <div class="item-time">12:00 PM</div>
+                        <div class="item-content">
+                            <div class="item-icon">🏨</div>
+                            <div class="item-details">
+                                <h4 class="item-title">Check-in at The Standard, Downtown LA</h4>
+                                <p class="item-subtitle">Downtown · Rooftop Pool</p>
+                            </div>
+                            <button class="item-remove" title="Remove">×</button>
+                        </div>
+                    </div>
+
+                    <div class="itinerary-item">
+                        <div class="item-time">2:00 PM</div>
+                        <div class="item-content">
+                            <div class="item-icon">🍔</div>
+                            <div class="item-details">
+                                <h4 class="item-title">Lunch at In-N-Out Burger</h4>
+                                <p class="item-subtitle">California Classic · No reservation needed</p>
+                            </div>
+                            <button class="item-remove" title="Remove">×</button>
+                        </div>
+                    </div>
+
+                    <div class="itinerary-empty-slot">
+                        <div class="empty-slot-content">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 5v14M5 12h14"></path>
+                            </svg>
+                            <span>Add activity from experiences</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Itinerary Summary -->
+                <div class="itinerary-summary">
+                    <div class="summary-stat">
+                        <span class="stat-value">3</span>
+                        <span class="stat-label">Activities</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-stat">
+                        <span class="stat-value">4</span>
+                        <span class="stat-label">Days Planned</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-stat">
+                        <span class="stat-value">17</span>
+                        <span class="stat-label">Days Left</span>
+                    </div>
+                </div>
+
+                <!-- Export Button -->
+                <button class="export-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7,10 12,15 17,10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    Export Itinerary
+                </button>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Add to Plan Modal -->
+    <div class="modal" id="add-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Add to Your Plan</h3>
+                <button class="modal-close" id="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-place-info">
+                    <h4 id="modal-place-name">Grand Canyon, Arizona</h4>
+                    <p id="modal-place-rating">★★★★★ · 287 reviews</p>
+                </div>
+                <div class="modal-form">
+                    <div class="form-group">
+                        <label>Select Day</label>
+                        <select class="form-select">
+                            <option>Day 1 - June 15</option>
+                            <option>Day 2 - June 16</option>
+                            <option>Day 3 - June 17</option>
+                            <option>Day 4 - June 18</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Time</label>
+                        <input type="time" class="form-input" value="10:00">
+                    </div>
+                    <div class="form-group">
+                        <label>Notes (optional)</label>
+                        <textarea class="form-textarea" placeholder="Add any personal notes..."></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="modal-cancel">Cancel</button>
+                <button class="btn-primary" id="modal-confirm">Add to Plan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">✓</div>
+        <div class="toast-message">Added to your itinerary!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
